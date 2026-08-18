@@ -1,0 +1,6 @@
+{
+  "name": "Số Hóa Hồ Sơ Đảng Viên - Kiểm Soát Tiến Độ QĐ 545",
+  "description": "Hệ thống kiểm soát quá trình số hóa hồ sơ Đảng viên (văn bản mật) hàng ngày của 4 nhóm theo từng chi bộ, theo dõi chỉ tiêu và tỷ lệ hoàn thành theo Quyết định 545",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
